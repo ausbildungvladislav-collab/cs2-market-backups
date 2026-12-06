@@ -1,0 +1,108 @@
+{
+  "generatedAt": "2026-12-06T16:47:28.629Z",
+  "backend": {
+    "status": "online",
+    "uptimeSeconds": 590112,
+    "database": "ok"
+  },
+  "players": {
+    "total": 11,
+    "onlineNow": 0,
+    "activeLast24h": 1,
+    "newLast24h": 0,
+    "blocked": 0
+  },
+  "economy": {
+    "virtualCoinsTotal": 17310.33,
+    "inventoryItems": 150,
+    "transactions": 5675,
+    "caseOpens": 979
+  },
+  "games": {
+    "played": 1664,
+    "outcomes": [
+      {
+        "outcome": "loss",
+        "count": 1182
+      },
+      {
+        "outcome": "win",
+        "count": 442
+      }
+    ],
+    "byType": [
+      {
+        "game": "coinflip",
+        "count": 13
+      },
+      {
+        "game": "crash",
+        "count": 185
+      },
+      {
+        "game": "mines",
+        "count": 1249
+      },
+      {
+        "game": "multiplayer_upgrader",
+        "count": 3
+      },
+      {
+        "game": "roulette",
+        "count": 174
+      }
+    ]
+  },
+  "multiplayer": {
+    "activeRooms": 0,
+    "friends": 1,
+    "messages": 4,
+    "rounds": 40
+  },
+  "donations": {
+    "paidCount": 0,
+    "stars": 0
+  },
+  "popularInventorySkins": [
+    {
+      "skinId": "catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-3",
+      "owners": 4
+    },
+    {
+      "skinId": "catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-3",
+      "owners": 3
+    },
+    {
+      "skinId": "catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-4",
+      "owners": 3
+    },
+    {
+      "skinId": "catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-1",
+      "owners": 3
+    },
+    {
+      "skinId": "catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-2",
+      "owners": 3
+    },
+    {
+      "skinId": "catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-3",
+      "owners": 3
+    },
+    {
+      "skinId": "catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-4",
+      "owners": 3
+    },
+    {
+      "skinId": "catalog-skin-64d604ccd5cf-sfui-invtooltip-wear-amount-2",
+      "owners": 3
+    },
+    {
+      "skinId": "catalog-skin-64d604ccd5cf-sfui-invtooltip-wear-amount-3",
+      "owners": 3
+    },
+    {
+      "skinId": "catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-4",
+      "owners": 3
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+CS2 MARKET DATA SNAPSHOT
+
+[PLAYERS]
+telegram_id	username	balance	status	registered_at	last_active	inventory
+6102516662	s1mplex1d	37.77	active	2026-11-18 05:56:44	2026-12-06 14:56:51	—
+8876533050	Тихон	100.00	active	2026-11-19 18:52:28	2026-11-23 18:42:51	catalog-skin-9197715f9f3f-sfui-invtooltip-wear-amount-4, catalog-skin-9197715f9f3f-sfui-invtooltip-wear-amount-3, catalog-skin-1f95db2031e4-sfui-invtooltip-wear-amount-3, catalog-skin-5bd16f2599cf-sfui-invtooltip-wear-amount-4, catalog-skin-9197715f9f3f-sfui-invtooltip-wear-amount-1, catalog-skin-b986a2456e28-sfui-invtooltip-wear-amount-2, catalog-skin-b986a2456e28-sfui-invtooltip-wear-amount-4
+1906081574	Illyajr	100.00	active	2026-11-20 18:46:14	2026-11-20 18:46:24	—
+8036024640	Protywwsech	3872.19	active	2026-11-21 16:03:11	2026-12-05 13:55:37	—
+7978988668	Vanya_$bilionaire$💸💰	12772.67	active	2026-11-23 16:37:42	2026-12-01 08:04:59	catalog-skin-505c66da36c8-sfui-invtooltip-wear-amount-1, catalog-skin-484fe1d0665e-sfui-invtooltip-wear-amount-1, catalog-skin-484fe1d0665e-sfui-invtooltip-wear-amount-3, catalog-skin-484fe1d0665e-sfui-invtooltip-wear-amount-4, catalog-skin-484fe1d0665e-sfui-invtooltip-wear-amount-2, catalog-skin-5e5fcd7cad8e-sfui-invtooltip-wear-amount-1, catalog-skin-5e5fcd7cad8e-sfui-invtooltip-wear-amount-2, catalog-skin-5e5fcd7cad8e-sfui-invtooltip-wear-amount-3, catalog-skin-5e5fcd7cad8e-sfui-invtooltip-wear-amount-4, catalog-skin-56333a38bf41-sfui-invtooltip-wear-amount-1, catalog-skin-56333a38bf41-sfui-invtooltip-wear-amount-2, catalog-skin-56333a38bf41-sfui-invtooltip-wear-amount-3, catalog-skin-56333a38bf41-sfui-invtooltip-wear-amount-4, catalog-skin-35313981918b-sfui-invtooltip-wear-amount-1, catalog-skin-35313981918b-sfui-invtooltip-wear-amount-2, catalog-skin-35313981918b-sfui-invtooltip-wear-amount-3, catalog-skin-35313981918b-sfui-invtooltip-wear-amount-4, catalog-skin-5fdbc79e9391-sfui-invtooltip-wear-amount-2, catalog-skin-5fdbc79e9391-sfui-invtooltip-wear-amount-3, catalog-skin-5fdbc79e9391-sfui-invtooltip-wear-amount-4, catalog-skin-87624ab1abed-sfui-invtooltip-wear-amount-1, catalog-skin-87624ab1abed-sfui-invtooltip-wear-amount-2, catalog-skin-87624ab1abed-sfui-invtooltip-wear-amount-3, catalog-skin-87624ab1abed-sfui-invtooltip-wear-amount-4, catalog-skin-e04a45208ba1-sfui-invtooltip-wear-amount-1, catalog-skin-e04a45208ba1-sfui-invtooltip-wear-amount-4, catalog-skin-e04a45208ba1-sfui-invtooltip-wear-amount-2, catalog-skin-e04a45208ba1-sfui-invtooltip-wear-amount-3, catalog-skin-9abf6c56653a-sfui-invtooltip-wear-amount-1, catalog-skin-9abf6c56653a-sfui-invtooltip-wear-amount-2, catalog-skin-9abf6c56653a-sfui-invtooltip-wear-amount-3, catalog-skin-9abf6c56653a-sfui-invtooltip-wear-amount-4, catalog-skin-6467891391e9-sfui-invtooltip-wear-amount-2, catalog-skin-6467891391e9-sfui-invtooltip-wear-amount-4, catalog-skin-6e77ad6f522c-sfui-invtooltip-wear-amount-1, catalog-skin-6e77ad6f522c-sfui-invtooltip-wear-amount-3, catalog-skin-6e77ad6f522c-sfui-invtooltip-wear-amount-2, catalog-skin-6e77ad6f522c-sfui-invtooltip-wear-amount-4, catalog-skin-b6116401828b-sfui-invtooltip-wear-amount-2, catalog-skin-b6116401828b-sfui-invtooltip-wear-amount-4, catalog-skin-3e29c2ccb9d9-sfui-invtooltip-wear-amount-4, catalog-skin-feb04bb1e0da-sfui-invtooltip-wear-amount-4, catalog-skin-3cb4d80d3243-sfui-invtooltip-wear-amount-2, catalog-skin-3cb4d80d3243-sfui-invtooltip-wear-amount-3, catalog-skin-3cb4d80d3243-sfui-invtooltip-wear-amount-4, catalog-skin-f9f850e1e389-sfui-invtooltip-wear-amount-1, catalog-skin-f9f850e1e389-sfui-invtooltip-wear-amount-2, catalog-skin-f9f850e1e389-sfui-invtooltip-wear-amount-3, catalog-skin-f9f850e1e389-sfui-invtooltip-wear-amount-4, catalog-skin-e56f49876bdd-sfui-invtooltip-wear-amount-2, catalog-skin-e56f49876bdd-sfui-invtooltip-wear-amount-3, catalog-skin-e56f49876bdd-sfui-invtooltip-wear-amount-4, catalog-skin-7f85393d2fb1-sfui-invtooltip-wear-amount-1, catalog-skin-5039c3ce742f-sfui-invtooltip-wear-amount-3, catalog-skin-f10cd3871578-sfui-invtooltip-wear-amount-2, catalog-skin-ea4e27f0cd16-sfui-invtooltip-wear-amount-2, catalog-skin-d20050bb0d48-sfui-invtooltip-wear-amount-1, catalog-skin-9ed635da7e55-sfui-invtooltip-wear-amount-1, catalog-skin-9556d6c4e652-sfui-invtooltip-wear-amount-1, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-0, catalog-skin-5bfb28ad5a4d-sfui-invtooltip-wear-amount-4, catalog-skin-a4133c8cedcb-sfui-invtooltip-wear-amount-2, catalog-skin-1ea3c927a8e1-sfui-invtooltip-wear-amount-1, catalog-skin-ac0c22b15c7c-sfui-invtooltip-wear-amount-3, catalog-skin-5e8c819037fe-sfui-invtooltip-wear-amount-2, catalog-skin-e4e2e9641eee-sfui-invtooltip-wear-amount-1, catalog-skin-169fc42e8d8a-sfui-invtooltip-wear-amount-2, catalog-skin-5e983b2fc436-sfui-invtooltip-wear-amount-4, catalog-skin-438616f5a678-sfui-invtooltip-wear-amount-2, catalog-skin-9197715f9f3f-sfui-invtooltip-wear-amount-4, catalog-skin-cdca99fe25ed-sfui-invtooltip-wear-amount-3, catalog-skin-1ea3c927a8e1-sfui-invtooltip-wear-amount-1, catalog-skin-5e983b2fc436-sfui-invtooltip-wear-amount-4
+8182036921	as12345pil	27.10	active	2026-11-24 18:35:31	2026-11-24 18:37:23	catalog-skin-a6b38e973280-sfui-invtooltip-wear-amount-4, catalog-skin-6370d1af59f7-sfui-invtooltip-wear-amount-2
+8226154617	Barca Fan	100.00	active	2026-11-25 08:23:08	2026-11-25 12:49:10	catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-4, catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-3, catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-4, catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-2, catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-3, catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-4, catalog-skin-64d604ccd5cf-sfui-invtooltip-wear-amount-2, catalog-skin-64d604ccd5cf-sfui-invtooltip-wear-amount-3, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-1, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-2, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-3, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-4, catalog-skin-597120dcc9dc-sfui-invtooltip-wear-amount-2, catalog-skin-597120dcc9dc-sfui-invtooltip-wear-amount-3, catalog-skin-597120dcc9dc-sfui-invtooltip-wear-amount-4, catalog-skin-64f9b04b2558-sfui-invtooltip-wear-amount-1, catalog-skin-64f9b04b2558-sfui-invtooltip-wear-amount-2, catalog-skin-64f9b04b2558-sfui-invtooltip-wear-amount-3, catalog-skin-64f9b04b2558-sfui-invtooltip-wear-amount-4, catalog-skin-1cae9ba1aa38-sfui-invtooltip-wear-amount-2, catalog-skin-1cae9ba1aa38-sfui-invtooltip-wear-amount-3, catalog-skin-968b010d42f7-sfui-invtooltip-wear-amount-1, catalog-skin-968b010d42f7-sfui-invtooltip-wear-amount-2, catalog-skin-968b010d42f7-sfui-invtooltip-wear-amount-3, catalog-skin-968b010d42f7-sfui-invtooltip-wear-amount-4, catalog-skin-66a37bb94450-sfui-invtooltip-wear-amount-2, catalog-skin-66a37bb94450-sfui-invtooltip-wear-amount-1, catalog-skin-66a37bb94450-sfui-invtooltip-wear-amount-3, catalog-skin-66a37bb94450-sfui-invtooltip-wear-amount-4, catalog-skin-8ac8f9231892-sfui-invtooltip-wear-amount-2, catalog-skin-8ac8f9231892-sfui-invtooltip-wear-amount-1, catalog-skin-8ac8f9231892-sfui-invtooltip-wear-amount-4, catalog-skin-8ac8f9231892-sfui-invtooltip-wear-amount-3
+8029638434	Giuseppe Verderame	100.00	active	2026-11-25 08:25:31	2026-12-01 08:04:43	catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-3, catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-4, catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-2, catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-3, catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-4, catalog-skin-64d604ccd5cf-sfui-invtooltip-wear-amount-2, catalog-skin-64d604ccd5cf-sfui-invtooltip-wear-amount-3, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-1, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-2, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-3, catalog-skin-921a5a81c48a-sfui-invtooltip-wear-amount-0
+9178892249	Jagveer Singh	100.00	active	2026-11-25 09:12:01	2026-11-26 10:24:12	catalog-skin-921a5a81c48a-sfui-invtooltip-wear-amount-0, catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-3, catalog-skin-64d604ccd5cf-sfui-invtooltip-wear-amount-2, catalog-skin-3f6a1c06a5b1-sfui-invtooltip-wear-amount-4, catalog-skin-64d604ccd5cf-sfui-invtooltip-wear-amount-3, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-1, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-2, catalog-skin-5430f34eb2d8-sfui-invtooltip-wear-amount-3, catalog-skin-a169fd0b8b16-sfui-invtooltip-wear-amount-2, catalog-skin-a169fd0b8b16-sfui-invtooltip-wear-amount-4, catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-1, catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-2, catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-3, catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-4, catalog-skin-6305d7d593bd-sfui-invtooltip-wear-amount-2, catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-0, catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-3, catalog-skin-6305d7d593bd-sfui-invtooltip-wear-amount-3
+7416203317	РР ЯЯ	99.81	active	2026-11-25 14:27:29	2026-11-25 14:30:13	catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-3, catalog-skin-5dea0b69d286-sfui-invtooltip-wear-amount-4, catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-2, catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-3, catalog-skin-b01bdbd2c238-sfui-invtooltip-wear-amount-4, catalog-skin-58267df1cb9f-sfui-invtooltip-wear-amount-3
+8696590096	Rer Mo	0.79	active	2026-12-03 21:28:27	2026-12-03 21:30:25	—
+
+[LAST 100 TRANSACTIONS]
+id	telegram_id	amount	label	admin_id	reason	created_at
+7974	6102516662	0.00	Mines: проигрыш	—	—	2026-12-06 14:56:48
+7973	6102516662	-900.00	Mines: ставка	—	—	2026-12-06 14:56:44
+7972	6102516662	10.00	Mines: выигрыш	—	—	2026-12-06 14:56:24
+7971	6102516662	-10.00	Mines: ставка	—	—	2026-12-06 14:56:16
+7970	8036024640	29.98	Продажа: catalog-skin-56be8a3a2bb8-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:55:37
+7969	8036024640	42.88	Продажа: catalog-skin-59794e3e53ad-sfui-invtooltip-wear-amount-3	—	—	2026-12-05 13:55:36
+7968	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:55:31
+7967	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:50:42
+7966	8036024640	109.79	Продажа: catalog-skin-5f88639ccf1f-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:46:29
+7965	8036024640	29.98	Продажа: catalog-skin-56be8a3a2bb8-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:46:28
+7964	8036024640	29.98	Продажа: catalog-skin-56be8a3a2bb8-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:46:28
+7963	8036024640	90.00	Продажа: catalog-skin-3c8d6d2066c5-sfui-invtooltip-wear-amount-0	—	—	2026-12-05 13:46:27
+7962	8036024640	7.50	Продажа: catalog-skin-cdca99fe25ed-sfui-invtooltip-wear-amount-3	—	—	2026-12-05 13:46:27
+7961	8036024640	7.50	Продажа: catalog-skin-cdca99fe25ed-sfui-invtooltip-wear-amount-3	—	—	2026-12-05 13:46:27
+7960	8036024640	49.50	Продажа: catalog-skin-74b1243eefd1-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:46:26
+7959	8036024640	6.73	Продажа: catalog-skin-9197715f9f3f-sfui-invtooltip-wear-amount-3	—	—	2026-12-05 13:46:26
+7958	8036024640	57.74	Продажа: catalog-skin-b8631ce3380d-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:46:25
+7957	8036024640	42.92	Продажа: catalog-skin-2a4a5474d917-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:46:24
+7956	8036024640	42.92	Продажа: catalog-skin-2a4a5474d917-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:46:24
+7955	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:46:18
+7954	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:46:13
+7953	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:46:08
+7952	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:46:02
+7951	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:55
+7950	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:50
+7949	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:45
+7948	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:39
+7947	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:34
+7946	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:28
+7945	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:22
+7944	8036024640	42.92	Продажа: catalog-skin-2a4a5474d917-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:45:18
+7943	8036024640	7.51	Продажа: catalog-skin-ba00fd57f9ef-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:45:17
+7942	8036024640	7.51	Продажа: catalog-skin-ba00fd57f9ef-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:45:17
+7941	8036024640	57.74	Продажа: catalog-skin-b8631ce3380d-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:45:17
+7940	8036024640	57.74	Продажа: catalog-skin-b8631ce3380d-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:45:17
+7939	8036024640	67.26	Продажа: catalog-skin-a14dff866da7-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:45:16
+7938	8036024640	49.50	Продажа: catalog-skin-74b1243eefd1-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:45:15
+7937	8036024640	49.50	Продажа: catalog-skin-74b1243eefd1-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:45:15
+7936	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:08
+7935	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:45:03
+7934	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:57
+7933	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:51
+7932	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:45
+7931	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:39
+7930	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:33
+7929	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:27
+7928	8036024640	7.51	Продажа: catalog-skin-ba00fd57f9ef-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:44:23
+7927	8036024640	7.51	Продажа: catalog-skin-ba00fd57f9ef-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:44:23
+7926	8036024640	180.73	Продажа: catalog-skin-58bc8f68c5c5-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:44:22
+7925	8036024640	7.50	Продажа: catalog-skin-cdca99fe25ed-sfui-invtooltip-wear-amount-3	—	—	2026-12-05 13:44:22
+7924	8036024640	36.00	Продажа: catalog-skin-1e5240e9d466-sfui-invtooltip-wear-amount-0	—	—	2026-12-05 13:44:21
+7923	8036024640	48.65	Продажа: catalog-skin-fd9ff5748aa5-sfui-invtooltip-wear-amount-3	—	—	2026-12-05 13:44:21
+7922	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:16
+7921	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:09
+7920	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:44:01
+7919	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:43:56
+7918	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:43:50
+7917	8036024640	-55.00	Открытие кейса: knife	—	—	2026-12-05 13:43:44
+7916	8036024640	42.51	Продажа: catalog-skin-252dd6c23b7d-sfui-invtooltip-wear-amount-3	—	—	2026-12-05 13:43:39
+7915	8036024640	106.71	Продажа: catalog-skin-f17c8f06006a-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:43:38
+7914	8036024640	36.00	Продажа: catalog-skin-1e5240e9d466-sfui-invtooltip-wear-amount-0	—	—	2026-12-05 13:43:38
+7913	8036024640	42.92	Продажа: catalog-skin-2a4a5474d917-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:43:37
+7912	8036024640	-55.00	Открытие кейса: knife	—	—	2026-12-05 13:43:29
+7911	8036024640	-55.00	Открытие кейса: knife	—	—	2026-12-05 13:43:20
+7910	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:43:14
+7909	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:43:08
+7908	8036024640	57.74	Продажа: catalog-skin-b8631ce3380d-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:43:04
+7907	8036024640	77.18	Продажа: catalog-skin-ba052cf18c66-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:43:04
+7906	8036024640	42.92	Продажа: catalog-skin-2a4a5474d917-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:43:03
+7905	8036024640	42.92	Продажа: catalog-skin-2a4a5474d917-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:43:03
+7904	8036024640	49.50	Продажа: catalog-skin-74b1243eefd1-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:43:02
+7903	8036024640	49.50	Продажа: catalog-skin-74b1243eefd1-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:43:02
+7902	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:42:56
+7901	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:42:50
+7900	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:42:43
+7899	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:42:38
+7898	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:42:31
+7897	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:42:22
+7896	8036024640	36.00	Продажа: catalog-skin-1e5240e9d466-sfui-invtooltip-wear-amount-0	—	—	2026-12-05 13:42:18
+7895	8036024640	109.79	Продажа: catalog-skin-5f88639ccf1f-sfui-invtooltip-wear-amount-2	—	—	2026-12-05 13:42:17
+7894	8036024640	7.50	Продажа: catalog-skin-cdca99fe25ed-sfui-invtooltip-wear-amount-3	—	—	2026-12-05 13:42:17
+7893	8036024640	49.50	Продажа: catalog-skin-74b1243eefd1-sfui-invtooltip-wear-amount-1	—	—	2026-12-05 13:42:16
+7892	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:42:11
+7891	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:42:02
+7890	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:41:56
+7889	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-05 13:41:49
+7888	8036024640	50.00	Ежедневный бонус	—	—	2026-12-04 21:24:43
+7887	8036024640	6.62	Продажа: catalog-skin-9197715f9f3f-sfui-invtooltip-wear-amount-3	—	—	2026-12-04 21:24:38
+7886	8036024640	42.35	Продажа: catalog-skin-32a30647e564-sfui-invtooltip-wear-amount-0	—	—	2026-12-04 21:24:38
+7885	8036024640	42.35	Продажа: catalog-skin-32a30647e564-sfui-invtooltip-wear-amount-0	—	—	2026-12-04 21:24:38
+7884	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-04 21:24:31
+7883	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-04 21:24:26
+7882	8036024640	-30.00	Открытие кейса: elite	—	—	2026-12-04 21:24:21
+7881	8036024640	0.00	Mines: проигрыш	—	—	2026-12-04 21:24:17
+7880	8036024640	-100.00	Mines: ставка	—	—	2026-12-04 21:24:15
+7879	8036024640	362.00	Mines: выигрыш	—	—	2026-12-04 21:24:11
+7878	8036024640	-100.00	Mines: ставка	—	—	2026-12-04 21:23:56
+7877	8036024640	100.00	Mines: выигрыш	—	—	2026-12-04 21:23:53
+7876	8036024640	-100.00	Mines: ставка	—	—	2026-12-04 21:23:50
+7875	8036024640	100.00	Mines: выигрыш	—	—	2026-12-04 21:23:48
+
+[LAST 100 GAMES]
+event_id	telegram_id	game	outcome	wager	payout	created_at
+b6778354-d665-489d-962e-ee20a1fe6b88	6102516662	mines	loss	900.00	0.00	2026-12-06 14:56:44
+df950d70-5cc4-4270-be1c-ff83e036426a	6102516662	mines	win	10.00	10.00	2026-12-06 14:56:16
+658ebbc9-cdc6-477f-b27b-eaff8c8c6277	8036024640	mines	loss	100.00	0.00	2026-12-04 21:24:15
+2564b58a-284c-4ad4-86ca-ed77ce983c9d	8036024640	mines	win	100.00	362.00	2026-12-04 21:23:56
+662bb29f-5495-44fd-8396-3539808a7b80	8036024640	mines	win	100.00	100.00	2026-12-04 21:23:50
+790a7ba3-012c-45cd-b8da-5eeff06d75eb	8036024640	mines	win	100.00	100.00	2026-12-04 21:23:41
+a5ca3630-0e68-4109-8d15-71d282b23d19	8036024640	mines	win	100.00	100.00	2026-12-04 21:23:29
+db77e24a-e1cd-4121-91c4-446c9d096f1b	8036024640	coinflip	win	100.00	110.00	2026-12-04 21:16:25
+073c487b-c8e0-4a2b-bb1d-decdf82bb213	8036024640	mines	loss	10.00	0.00	2026-12-04 21:16:07
+a9f2a40e-46c9-4e0a-b6f1-f10abadc9e8b	8036024640	mines	loss	10.00	0.00	2026-12-04 21:16:04
+97dabc42-f4e9-4a1f-bb4d-5e57d6f103d0	8036024640	mines	loss	10.00	0.00	2026-12-04 21:15:56
+d1e5c78c-d88e-4f6b-8df1-7f69f52a0eef	8696590096	crash	loss	113.00	0.00	2026-12-03 21:30:07
+f2d4292e-43c9-424e-a1e1-6e786d672d59	8696590096	crash	loss	15.00	0.00	2026-12-03 21:29:36
+fa94d194-f328-41e7-b18e-3d08e6aba5ca	7978988668	coinflip	loss	100.00	0.00	2026-12-01 08:04:32
+1a55b5c5-b002-4382-b209-8e26adb08e6b	8036024640	mines	win	10.00	28.10	2026-11-30 14:24:06
+4bd67b58-69bc-4619-adfa-485831762927	7978988668	coinflip	win	100.00	110.00	2026-11-30 11:37:52
+2bb83c15-76eb-4048-baa2-348e271d110c	6102516662	crash	loss	10.00	0.00	2026-11-30 07:41:20
+9e04aeec-fbf7-4a99-bdc8-df95cc41bf59	6102516662	crash	loss	10.00	0.00	2026-11-30 07:41:19
+0d3b8d73-f455-4bef-80b4-f87382110407	6102516662	crash	loss	10.00	0.00	2026-11-30 07:41:17
+aeb80e04-fc7c-469f-a62c-c42d4f48d831	6102516662	roulette	win	10.00	50.00	2026-11-30 07:41:10
+43097f5a-3c83-4c31-9374-555cecb15d1d	6102516662	roulette	loss	10.00	0.00	2026-11-30 07:41:06
+ed8b8679-430d-45f0-ad23-55bc0ff9e136	6102516662	roulette	loss	10.00	0.00	2026-11-30 07:41:02
+4a6ee56d-5892-469e-96fc-61d2985b4176	6102516662	roulette	loss	10.00	0.00	2026-11-30 07:40:54
+bc92c9ce-e424-4d64-aef1-9f710ac83537	6102516662	coinflip	win	10.00	11.00	2026-11-30 07:40:47
+e44c7bc3-b2ef-4eef-8c5f-d586ab3e3ece	6102516662	mines	win	10.00	22.70	2026-11-30 07:40:35
+87360730-fb70-4c8f-a07a-bb54abad893f	6102516662	mines	win	10.00	10.00	2026-11-30 07:40:29
+b4a9bc10-6d91-4d3a-8734-33c225b3e1f4	6102516662	mines	win	10.00	10.00	2026-11-30 07:40:21
+3a91e6ab-2caf-438d-b2bd-a078c1d49971	6102516662	mines	loss	10.00	0.00	2026-11-30 07:40:19
+1cd84a75-4116-46e4-9514-092668c75b7d	6102516662	mines	loss	10.00	0.00	2026-11-30 07:40:17
+0ce8e840-2da5-4306-87e8-48b13fbb4e20	6102516662	mines	loss	10.00	0.00	2026-11-30 07:40:15
+a916dec3-c969-4b74-adae-47150c32a50e	6102516662	mines	loss	10.00	0.00	2026-11-30 07:40:13
+231a2301-3014-429c-b39e-7eb1dfcc0639	6102516662	mines	win	10.00	10.00	2026-11-30 07:39:50
+f36a9e1a-e03a-4120-8708-bc904d728714	6102516662	mines	win	10.00	10.00	2026-11-30 05:02:07
+2c816a61-2865-4254-acef-fc803c0e6f4c	6102516662	mines	win	10.00	10.00	2026-11-29 20:55:37
+4566df0b-bca1-42d5-bbcf-f1cfa5769d72	6102516662	mines	win	10.00	10.00	2026-11-29 20:48:34
+10bc8317-11ef-4ae3-a131-f9708a527159	6102516662	mines	loss	10.00	0.00	2026-11-29 20:48:30
+3721371f-8457-483c-8422-1e363355c338	6102516662	crash	win	10.00	32.97	2026-11-29 20:48:25
+8185190b-0d8c-40e8-a066-6a1d75639f9e	6102516662	roulette	win	10.00	10.50	2026-11-29 20:48:18
+d482e35b-fe38-4335-a289-768badd579ba	6102516662	coinflip	win	10.00	11.00	2026-11-29 20:48:13
+706fb242-f7b1-4616-82bc-63d0e9042d7f	6102516662	mines	win	10.00	10.00	2026-11-29 20:46:16
+fd5ac8bf-40ec-4c28-9ec5-3e63e568692b	6102516662	mines	loss	10.00	0.00	2026-11-29 20:17:41
+774acce4-f2d0-4119-824f-be50a5ae1c2e	6102516662	mines	win	10.00	5.40	2026-11-29 20:14:43
+69ee3c98-03ca-4931-84bc-ef4155110bee	6102516662	mines	win	10.00	5.10	2026-11-29 20:14:36
+0517d240-134e-4fda-9d4e-61ac30fae6e1	6102516662	mines	loss	10.00	0.00	2026-11-29 20:14:32
+8934c82c-51d5-4c50-a79d-531d5237ea4a	6102516662	mines	win	10.00	5.60	2026-11-29 20:14:23
+18b70375-92d4-484b-8287-6301963c0ce6	6102516662	mines	win	10.00	14.10	2026-11-29 20:14:08
+9e7d8d6e-e9c2-44db-9d21-da32ecaf9a28	6102516662	mines	loss	10.00	0.00	2026-11-29 20:14:01
+0e8bfa8b-4177-40a3-a602-1d0ec2eb7792	6102516662	roulette	loss	10.00	0.00	2026-11-29 20:13:54
+6f43e306-3a21-4ccc-add0-9457ad57a167	6102516662	crash	loss	10.00	0.00	2026-11-29 20:13:43
+37c9b860-a5e4-4ac2-8137-4c6da018dfcc	6102516662	crash	loss	10.00	0.00	2026-11-29 20:13:41
+50d04cf7-87bf-43a6-8be4-2be9bae17e76	6102516662	crash	loss	10.00	0.00	2026-11-29 20:13:39
+b782a9b5-25ac-4299-bbd4-27abe3c033e6	6102516662	crash	win	10.00	40.49	2026-11-29 20:13:35
+6eab706a-b576-474a-8eab-50e3cae92beb	6102516662	mines	win	10000.00	19600.00	2026-11-29 19:09:37
+bca675df-8890-4299-b276-576ebd1a6027	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:09:35
+cad6e2a4-c603-4cfd-b820-784b9730b317	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:09:32
+c9b29275-12ce-4c87-9f29-9223c8aa3421	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:09:27
+2aef596f-b67a-4e54-be00-1249bcedab58	6102516662	mines	win	10000.00	23000.00	2026-11-29 19:09:15
+70f6edce-b1e9-47c2-8f6e-b30bb34a9b74	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:09:12
+6bfa7ad4-cb29-4df6-8d8a-2c872ef31130	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:09:08
+42fc60a8-2411-4ccd-b7f6-4e2f79ba7fa1	6102516662	mines	win	10000.00	23000.00	2026-11-29 19:08:58
+465091f6-5773-48fa-a40b-50a37a180da1	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:06:02
+e16a2f39-ff12-4717-82ab-f7a2383deccd	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:06:00
+dd79294c-172c-4df7-a058-6b9b53459187	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:05:58
+bb212d1c-2f2c-4144-ab44-aef9f5d11160	6102516662	mines	loss	10000.00	0.00	2026-11-29 19:05:50
+e58bb30c-d0d1-4823-8817-9abf20cea62c	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:51
+f44c47a7-12ac-43ba-a9fc-b62f127b358c	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:48
+cceb575d-47ae-474f-b7ab-417dbec617e6	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:46
+130c2223-2e91-4675-bb50-c4e15294d33b	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:43
+328f1505-ab52-44e3-b6bf-1f6afa50f2e8	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:37
+2a384a7a-6a8c-47ae-b724-df18f116d34a	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:35
+becde3d0-f8ab-4ca0-8571-fa804e2e627d	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:33
+92048047-ebe3-4dc8-982a-00b92d8693ae	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:29
+302435bf-f393-4704-b420-51808fd01188	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:26
+f4b65ebb-c812-488f-8539-307d09ff81a8	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:23
+370505aa-0204-4197-a470-aa1fc09234df	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:21
+c13a71d4-433f-448e-84a5-69a47f144515	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:18
+108138bc-8cc3-492b-b2a1-db9c87851d02	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:16
+6d54588b-1ec2-4cda-bc91-7f9810f25f48	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:15
+5a70d026-c3a8-4159-a6e9-2b38cc017049	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:12
+e7d55803-85e8-4b1e-ad3e-83a232ce1e42	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:18:06
+3615cd5f-b125-4e75-bd58-44f3e7bea9f8	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:56
+d4400462-04d4-40da-852f-cc6bd5999678	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:55
+70bf2715-707d-4ad2-8662-3093bb6c0c59	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:53
+e0da1b14-acdb-4e6a-8c0e-7c642231483a	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:51
+ae181950-d010-4b01-98f3-12e83acd0629	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:49
+00c68456-ce3e-405d-a135-f2612f14408f	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:46
+3ea01a66-f3e1-4ea7-93c7-945198d50475	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:44
+e096dc4a-9e1c-405f-82d6-cd31c7ddd0d4	6102516662	mines	win	1000.00	4850.00	2026-11-27 13:10:33
+9f3b01a7-aaba-47ef-9fae-960ce8fafeb0	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:25
+d1d80bab-9d94-4dad-a7d6-6d47963c38b5	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:23
+699605a6-27e4-4da7-acb2-01d98c9d019b	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:19
+26d529de-de36-4a9e-9228-5e1e0e1b36e6	6102516662	mines	win	1000.00	2770.00	2026-11-27 13:10:10
+7d8e9caf-4ced-43f7-a034-75012943caba	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:07
+4a03f8e8-0627-4da0-8325-52f9db847fb5	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:05
+fc2b517f-12db-4edf-abb5-7dc9959de66b	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:10:01
+71d7e2af-d5b7-4ff9-9ca0-5aa06192d910	6102516662	mines	win	1000.00	2770.00	2026-11-27 13:09:54
+26d93ac4-28bc-4122-b561-f84d7ddc8a08	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:09:52
+85f65db3-d8e1-4a0a-a4fd-b6a3a5f10b5c	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:09:49
+be65c30b-473f-48b1-b271-0cd01ae6c3d7	6102516662	mines	win	1000.00	4900.00	2026-11-27 13:09:39
+400d5d7c-160d-4d79-a9a3-c512a9c20714	6102516662	mines	loss	1000.00	0.00	2026-11-27 13:09:27
+
+[LAST 100 ADMIN ACTIONS]
+admin_id	target_id	action	old_value	new_value	reason	created_at
+6102516662	6102516662	add_coins	0	500	Hh	2026-11-30 07:39:23
+6102516662	6102516662	add_coins	3.43	103.43	Hh	2026-11-29 20:45:44
+6102516662	6102516662	add_coins	0	100	Рр	2026-11-29 20:13:19
+6102516662	6102516662	remove_coins	45337.44	0	Оо	2026-11-29 20:11:20
+6102516662	6102516662	remove_coins	506279.89	6279.89	Nechochu	2026-11-27 13:05:12
+6102516662	6102516662	add_coins	9582.360000000002	509582.36	Gg	2026-11-19 10:27:50
+6102516662	6102516662	add_coins	0.46999999999999176	10000.47	Mamenky	2026-11-18 17:40:06
+6102516662	6102516662	add_coins	29.75000000000006	89.75	Gg	2026-11-18 17:30:02
+6102516662	8876533050	add_coins	0	100	Рр	2026-11-29 20:13:13
+6102516662	8036024640	add_coins	0	100	Рр	2026-11-29 20:13:07
+6102516662	7978988668	add_coins	0	100	Рр	2026-11-29 20:12:59
+6102516662	8226154617	add_coins	0	100	Рр	2026-11-29 20:12:49
+6102516662	8029638434	add_coins	0	100	Рр	2026-11-29 20:12:41
+6102516662	9178892249	remove_coins	300	100	Рр	2026-11-29 20:12:31
+6102516662	9178892249	add_coins	200	300	Рр	2026-11-29 20:12:21
+6102516662	9178892249	add_coins	100	200	Рр	2026-11-29 20:12:21
+6102516662	9178892249	add_coins	0	100	Рр	2026-11-29 20:12:21
+6102516662	8036024640	remove_coins	496.43	0	Рр	2026-11-29 20:12:12
+6102516662	8036024640	remove_coins	567420496.43	496.43	Рр	2026-11-29 20:12:02
+6102516662	8036024640	remove_coins	4567420496.43	567420496.43	Оо	2026-11-29 20:11:48
+6102516662	8036024640	remove_coins	4571420496.43	4567420496.43	Рр	2026-11-29 20:11:35
+6102516662	8036024640	remove_coins	4575420496.43	4571420496.43	Рр	2026-11-29 20:11:35
+6102516662	8036024640	remove_coins	4579420496.43	4575420496.43	Рр	2026-11-29 20:11:35
+6102516662	8876533050	remove_coins	418.67	0	Рр	2026-11-29 20:11:00
+6102516662	8036024640	remove_coins	5179420496.43	4579420496.43	Оо	2026-11-29 20:10:37
+6102516662	8036024640	remove_coins	5779420496.43	5179420496.43	Оо	2026-11-29 20:10:36
+6102516662	8036024640	remove_coins	6379420496.43	5779420496.43	Ир	2026-11-29 20:10:21
+6102516662	8036024640	remove_coins	6979420496.43	6379420496.43	Ир	2026-11-29 20:10:21
+6102516662	8036024640	remove_coins	6980020496.43	6979420496.43	Ооо	2026-11-29 20:10:08
+6102516662	8036024640	remove_coins	7080020495.43	6980020496.43	Лл	2026-11-29 20:09:47
+6102516662	7978988668	remove_coins	1060909.1	0	Оо	2026-11-29 20:09:31
+6102516662	8226154617	remove_coins	304121.14	0	Ррр	2026-11-29 20:08:20
+6102516662	8029638434	remove_coins	30799.48	0	Ьь	2026-11-29 20:08:04
+6102516662	9178892249	remove_coins	10882.69	0	Рр	2026-11-29 20:07:48
+6102516662	8036024640	remove_coins	8079092393.13	7080092393.13	Р	2026-11-29 19:17:56
+6102516662	8036024640	remove_coins	8979092393.13	8079092393.13	Пп	2026-11-29 19:16:39
+6102516662	8036024640	remove_coins	9979092393.13	8979092393.13	Пп	2026-11-29 19:16:19
+6102516662	8036024640	remove_coins	9989092392.13	9979092393.13	Пп	2026-11-29 19:15:44
+6102516662	8036024640	remove_coins	9990091483.13	9989092392.13	Пп	2026-11-29 19:15:15
+6102516662	8036024640	remove_coins	10000091483.13	9990091483.13	Пп	2026-11-29 19:14:04
+6102516662	8036024640	add_coins	83.13	10000000083.13	Про	2026-11-29 19:10:17
+6102516662	7978988668	add_coins	0.05	6666.05	Билионарь	2026-11-24 08:24:47
+6102516662	8036024640	add_coins	3.46	503.46	Гей	2026-11-23 15:00:29
+6102516662	8036024640	add_coins	2.61	52.61	Geny	2026-11-23 14:10:51
+6102516662	8036024640	add_coins	4.67	10004.67	I vse	2026-11-22 19:56:24
+6102516662	8036024640	add_coins	320.13	60320.13	Гени	2026-11-22 19:04:25
+6102516662	8036024640	add_coins	2812.4800000000023	7812.48	Gg	2026-11-21 21:11:51
+6102516662	8036024640	unblock	"blocked"	"active"	Gay	2026-11-21 21:11:39
+6102516662	8036024640	block	"active"	"blocked"	Blocked	2026-11-21 21:08:11
+6102516662	8036024640	remove_coins	12826.549999999992	2826.55	Читер	2026-11-21 18:25:22
+6102516662	8036024640	add_coins	718.96	4818.96	Гей	2026-11-21 16:44:42
+6102516662	8036024640	remove_coins	4718.959999999999	718.96	Гей	2026-11-21 16:43:38
+6102516662	8876533050	add_coins	33.370000000000005	533.37	Гей	2026-11-20 18:31:59
